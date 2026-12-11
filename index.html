@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grainy Gradient Background Generator Pro - Free Online Tool</title>
+  <meta name="description" content="Create stunning grainy gradient backgrounds online for free. Generate linear, radial, mesh and multi-color gradients with customizable noise, 100+ presets, PNG, JPG and 4K downloads.">
+  <meta name="keywords" content="grainy gradient generator, grainy gradient background, gradient noise generator, free gradient background generator, mesh gradient generator, grain texture background, gradient background maker, noise gradient generator, 4K gradient wallpaper, CSS gradient generator">
+  <meta name="author" content="Grainy Gradients">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://huain12.github.io/grainy-gradient/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Grainy Gradient Background Generator Pro - Free Online Tool">
+  <meta property="og:description" content="Create stunning grainy gradient backgrounds online for free. Linear, radial, mesh and multi-color gradients with customizable noise, 100+ presets, PNG, JPG and 4K downloads.">
+  <meta property="og:url" content="https://huain12.github.io/grainy-gradient/">
+  <meta property="og:image" content="https://huain12.github.io/grainy-gradient/assets/preview.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Preview of a grainy gradient background made with the Grainy Gradient Background Generator Pro">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Grainy Gradient Background Generator Pro - Free Online Tool">
+  <meta name="twitter:description" content="Create stunning grainy gradient backgrounds online for free. Linear, radial, mesh and multi-color gradients with customizable noise, 100+ presets, PNG, JPG and 4K downloads.">
+  <meta name="twitter:image" content="https://huain12.github.io/grainy-gradient/assets/preview.svg">
+  <meta name="twitter:image:alt" content="Preview of a grainy gradient background made with the Grainy Gradient Background Generator Pro">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Grainy Gradient Background Generator Pro",
+    "url": "https://huain12.github.io/grainy-gradient/",
+    "applicationCategory": "DesignApplication",
+    "operatingSystem": "Any",
+    "isAccessibleForFree": true,
+    "description": "Create stunning grainy gradient backgrounds online for free. Generate linear, radial, mesh and multi-color gradients with customizable noise, 100+ presets, PNG, JPG and 4K downloads.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "What is a grainy gradient background?", "acceptedAnswer": { "@type": "Answer", "text": "A grainy gradient background is a smooth colour gradient with a fine film-like noise texture layered on top. The grain removes banding, adds a tactile, printed feel, and makes flat gradients look richer and more premium." } },
+      { "@type": "Question", "name": "How do I generate a grainy gradient background?", "acceptedAnswer": { "@type": "Answer", "text": "Pick a gradient type (linear, radial, mesh or multi-color), choose your colours, then tune the grain controls — intensity, scale, opacity, density and seed. The preview updates live, and you can download the result as PNG or JPG." } },
+      { "@type": "Question", "name": "What is the difference between linear, radial and mesh gradients?", "acceptedAnswer": { "@type": "Answer", "text": "A linear gradient blends colours along a straight line at an angle. A radial gradient blends outward from a centre point. A mesh gradient blends several colour points placed anywhere on the canvas, producing soft, organic, multi-directional colour fields." } },
+      { "@type": "Question", "name": "Can I download my gradient in 4K?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The export panel offers 3840x2160 landscape, 2160x3840 portrait and 4096x4096 square 4K presets, plus custom sizes from 16 to 8192 pixels. Exports are rendered directly at the final resolution, never upscaled from the preview." } },
+      { "@type": "Question", "name": "Can I use the generated gradients for free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The generator is free to use and the backgrounds you create can be used in personal and commercial projects, including websites, social media, presentations and wallpapers." } },
+      { "@type": "Question", "name": "Can I copy the CSS for my gradient?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The CSS generator produces a ready-to-paste background declaration for your gradient, including an optional SVG noise overlay that approximates the grain effect in pure CSS." } },
+      { "@type": "Question", "name": "Does the grain seed matter?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The noise is generated from a seeded random number generator, so the same seed always reproduces the exact same grain texture. Change the seed to get a fresh texture with the same settings." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Grainy Gradients home">
+        <img src="assets/favicon.svg" alt="Grainy Gradients logo — a colourful grainy gradient square" width="34" height="34">
+        <span>Grainy Gradients<small>Background Generator Pro</small></span>
+      </a>
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="./">Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Grainy Gradients</span>
+      </nav>
+      <button type="button" class="btn btn-ghost icon-btn" id="themeToggle" title="Switch between dark and light theme" aria-label="Switch theme">☾ Dark</button>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="tool-section" aria-labelledby="page-title">
+      <h1 id="page-title">Free Grainy Gradient Background Generator</h1>
+      <p class="tool-intro">Design a <strong>grainy gradient background</strong> in seconds. This free <strong>gradient background maker</strong> gives you linear, radial, mesh and multi-color gradients with a real procedural <strong>grain texture background</strong> — then exports it as a crisp PNG, JPG or <strong>4K gradient wallpaper</strong>. No sign-up, no watermark, everything runs in your browser.</p>
+
+      <div class="tool-layout">
+        <!-- ===== Preview column ===== -->
+        <div class="preview-col">
+          <div class="panel preview-panel">
+            <div class="preview-wrap">
+              <canvas id="previewCanvas" width="960" height="540" role="img" aria-label="Live preview of your grainy gradient background"></canvas>
+            </div>
+            <div class="preview-meta">
+              <span id="previewSizeLabel">Preview: 960 × 540</span>
+              <span id="previewConfigLabel">Linear · 3 colors</span>
+            </div>
+            <div class="preview-actions" role="group" aria-label="Quick actions">
+              <button type="button" class="btn" id="undoBtn" title="Undo last change (Ctrl+Z)" disabled>↩ Undo</button>
+              <button type="button" class="btn" id="redoBtn" title="Redo (Ctrl+Y)" disabled>↪ Redo</button>
+              <button type="button" class="btn btn-primary" id="randomizeAllBtn" title="Randomize gradient, colors and grain">⚄ Randomize All</button>
+            </div>
+            <div class="preview-actions" role="group" aria-label="Randomize options">
+              <button type="button" class="btn" id="randomizeColorsBtn" title="Randomize only the colors">Randomize Colors</button>
+              <button type="button" class="btn" id="randomizeGrainBtn" title="Randomize only the grain settings">Randomize Grain</button>
+              <button type="button" class="btn" id="randomizeMeshBtn" title="Randomize only the mesh points (mesh mode only)" disabled>Randomize Mesh</button>
+            </div>
+            <div class="status" id="statusArea" role="status" aria-live="polite"></div>
+          </div>
+
+          <!-- ===== Presets ===== -->
+          <section class="panel presets-panel" aria-labelledby="presets-heading">
+            <div class="panel-title">
+              <h2 id="presets-heading">Presets</h2>
+              <span class="hint" id="presetCount">112 presets</span>
+            </div>
+            <div class="preset-toolbar">
+              <label class="visually-hidden" for="presetSearch">Search presets</label>
+              <input type="search" id="presetSearch" placeholder="Search presets… e.g. sunset, neon, pastel" autocomplete="off">
+              <button type="button" class="btn" id="randomPresetBtn" title="Load a random preset">⚄ Random preset</button>
+            </div>
+            <div class="chips" id="presetCategories" role="group" aria-label="Filter presets by category"></div>
+            <div class="preset-grid" id="presetGrid"></div>
+          </section>
+        </div>
+
+        <!-- ===== Settings column ===== -->
+        <div class="settings-col">
+
+          <section class="panel" aria-labelledby="gradient-heading">
+            <h2 id="gradient-heading">Gradient</h2>
+            <div class="mode-tabs" role="group" aria-label="Gradient type">
+              <button type="button" class="mode-tab" data-mode="linear" aria-pressed="true" title="Straight-line blend between colors">Linear</button>
+              <button type="button" class="mode-tab" data-mode="radial" aria-pressed="false" title="Blend radiating out from a center point">Radial</button>
+              <button type="button" class="mode-tab" data-mode="mesh" aria-pressed="false" title="Organic blend of multiple color points">Mesh</button>
+              <button type="button" class="mode-tab" data-mode="multi" aria-pressed="false" title="Multi-color sweep around the center">Multi-color</button>
+            </div>
+
+            <div class="field" id="angleField">
+              <label for="angleRange">Angle <span class="value" id="angleValue">135°</span></label>
+              <input type="range" id="angleRange" min="0" max="360" step="1" value="135" title="Gradient angle in degrees">
+            </div>
+
+            <div id="radialFields" hidden>
+              <div class="field">
+                <label for="radialCx">Center X <span class="value" id="radialCxValue">50%</span></label>
+                <input type="range" id="radialCx" min="0" max="100" step="1" value="50" title="Horizontal position of the radial center">
+              </div>
+              <div class="field">
+                <label for="radialCy">Center Y <span class="value" id="radialCyValue">50%</span></label>
+                <input type="range" id="radialCy" min="0" max="100" step="1" value="50" title="Vertical position of the radial center">
+              </div>
+              <div class="field">
+                <label for="radialRadius">Radius <span class="value" id="radialRadiusValue">75%</span></label>
+                <input type="range" id="radialRadius" min="10" max="150" step="1" value="75" title="Outer radius of the radial gradient">
+              </div>
+              <div class="field">
+                <label for="radialSpread">Spread <span class="value" id="radialSpreadValue">100%</span></label>
+                <input type="range" id="radialSpread" min="0" max="100" step="1" value="100" title="How far the gradient reaches inward — 100 is a full radial, 0 is a thin outer ring">
+              </div>
+            </div>
+
+            <div id="meshFields" hidden>
+              <div class="field">
+                <label for="meshPointSelect">Edit mesh point</label>
+                <select id="meshPointSelect" title="Choose which mesh point to move"></select>
+              </div>
+              <div class="field">
+                <label for="meshPointX">Point X <span class="value" id="meshPointXValue">25%</span></label>
+                <input type="range" id="meshPointX" min="0" max="100" step="1" value="25" title="Horizontal position of the selected mesh point">
+              </div>
+              <div class="field">
+                <label for="meshPointY">Point Y <span class="value" id="meshPointYValue">25%</span></label>
+                <input type="range" id="meshPointY" min="0" max="100" step="1" value="25" title="Vertical position of the selected mesh point">
+              </div>
+              <div class="field">
+                <label for="meshSoftness">Softness <span class="value" id="meshSoftnessValue">60</span></label>
+                <input type="range" id="meshSoftness" min="0" max="100" step="1" value="60" title="How softly the mesh points blend into each other">
+                <p class="help">Higher softness = smoother, dreamier blending. Lower = tighter colour islands.</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="colors-heading">
+            <div class="panel-title">
+              <h2 id="colors-heading">Colors</h2>
+              <span class="hint" id="colorCountLabel">3 colors</span>
+            </div>
+            <div id="colorStops"></div>
+            <p class="field-error" id="hexError" role="alert"></p>
+            <div class="stop-actions">
+              <button type="button" class="btn btn-sm" id="addColorBtn" title="Add a color stop (maximum 8)">+ Add color</button>
+              <button type="button" class="btn btn-sm" id="resetColorsBtn" title="Restore the default colors">Reset colors</button>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="grain-heading">
+            <div class="panel-title">
+              <h2 id="grain-heading">Grain / Noise</h2>
+              <span class="hint">Seeded — reproducible</span>
+            </div>
+            <div class="field">
+              <label class="check-row" for="grainEnabled">
+                <input type="checkbox" id="grainEnabled" checked>
+                Enable grain
+              </label>
+            </div>
+            <div id="grainControls">
+              <div class="field">
+                <label for="grainIntensity">Intensity <span class="value" id="grainIntensityValue">30</span></label>
+                <input type="range" id="grainIntensity" min="0" max="100" step="1" value="30" title="How strong the grain contrast is">
+              </div>
+              <div class="field">
+                <label for="grainScale">Scale <span class="value" id="grainScaleValue">2 px</span></label>
+                <input type="range" id="grainScale" min="1" max="100" step="1" value="2" title="Noise pixel size — 1 is fine film grain, 100 is chunky blocks">
+              </div>
+              <div class="field">
+                <label for="grainOpacity">Opacity <span class="value" id="grainOpacityValue">55%</span></label>
+                <input type="range" id="grainOpacity" min="0" max="100" step="1" value="55" title="How visible the grain layer is">
+              </div>
+              <div class="field">
+                <label for="grainDensity">Density <span class="value" id="grainDensityValue">85%</span></label>
+                <input type="range" id="grainDensity" min="0" max="100" step="1" value="85" title="Coverage — what share of the surface carries grain">
+              </div>
+              <div class="field">
+                <label for="grainSeed">Seed</label>
+                <div class="inline-row">
+                  <input type="number" id="grainSeed" min="0" max="999999999" step="1" value="42" title="Noise seed — the same seed always gives the same texture">
+                  <button type="button" class="btn" id="randomizeSeedBtn" title="Pick a new random seed">⚄ New seed</button>
+                </div>
+                <p class="help">The same seed always reproduces the exact same grain texture.</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="export-heading">
+            <h2 id="export-heading">Export</h2>
+            <div class="export-grid">
+              <button type="button" class="btn btn-primary btn-block" id="exportPngBtn" title="Download a PNG at the custom size below">Download PNG</button>
+              <div class="inline-row">
+                <button type="button" class="btn btn-block" id="exportJpgBtn" title="Download a JPG at the custom size below">Download JPG</button>
+                <label class="visually-hidden" for="jpgQuality">JPG quality</label>
+                <select id="jpgQuality" title="JPG quality">
+                  <option value="0.5">Quality 0.5</option>
+                  <option value="0.7">Quality 0.7</option>
+                  <option value="0.8">Quality 0.8</option>
+                  <option value="0.9" selected>Quality 0.9</option>
+                  <option value="1">Quality 1.0</option>
+                </select>
+              </div>
+            </div>
+            <div class="field" style="margin-top:14px;">
+              <span class="label" id="size4kLabel">4K presets</span>
+              <div class="aspect-row" role="group" aria-labelledby="size4kLabel">
+                <button type="button" class="btn export-size" data-w="3840" data-h="2160" title="Export 3840 × 2160 PNG">4K Landscape</button>
+                <button type="button" class="btn export-size" data-w="2160" data-h="3840" title="Export 2160 × 3840 PNG">4K Portrait</button>
+                <button type="button" class="btn export-size" data-w="4096" data-h="4096" title="Export 4096 × 4096 PNG">4K Square</button>
+              </div>
+            </div>
+            <div class="field">
+              <span class="label" id="customSizeLabel">Custom size (16 – 8192 px)</span>
+              <div class="inline-row" role="group" aria-labelledby="customSizeLabel">
+                <label class="visually-hidden" for="customW">Custom width in pixels</label>
+                <input type="number" id="customW" min="16" max="8192" step="1" value="1920" title="Custom export width in pixels">
+                <span aria-hidden="true">×</span>
+                <label class="visually-hidden" for="customH">Custom height in pixels</label>
+                <input type="number" id="customH" min="16" max="8192" step="1" value="1080" title="Custom export height in pixels">
+              </div>
+              <p class="field-error" id="sizeError" role="alert"></p>
+            </div>
+            <div class="field">
+              <span class="label">Aspect ratio</span>
+              <div class="aspect-row" role="group" aria-label="Aspect ratio presets">
+                <button type="button" class="btn aspect-btn" data-ratio="16:9" title="Set custom size to 16:9">16:9</button>
+                <button type="button" class="btn aspect-btn" data-ratio="9:16" title="Set custom size to 9:16">9:16</button>
+                <button type="button" class="btn aspect-btn" data-ratio="1:1" title="Set custom size to 1:1">1:1</button>
+                <button type="button" class="btn aspect-btn" data-ratio="4:5" title="Set custom size to 4:5">4:5</button>
+                <button type="button" class="btn aspect-btn" data-ratio="3:2" title="Set custom size to 3:2">3:2</button>
+              </div>
+            </div>
+            <progress id="exportProgress" max="1" value="0" hidden aria-label="Export progress"></progress>
+            <p class="status" id="exportStatus" role="status" aria-live="polite"></p>
+          </section>
+
+          <section class="panel" aria-labelledby="css-heading">
+            <h2 id="css-heading">CSS Gradient</h2>
+            <pre class="css-output" aria-live="polite"><code id="cssOutput"></code></pre>
+            <label class="check-row" for="includeGrainCss">
+              <input type="checkbox" id="includeGrainCss">
+              Include SVG noise overlay
+            </label>
+            <div class="css-actions">
+              <button type="button" class="btn btn-primary" id="copyCssBtn" title="Copy the generated CSS to the clipboard">Copy CSS</button>
+              <button type="button" class="btn" id="resetCssBtn" title="Clear the CSS panel">Reset CSS</button>
+            </div>
+            <p class="copy-feedback" id="cssFeedback" role="status" aria-live="polite"></p>
+          </section>
+
+          <section class="panel" aria-labelledby="favorites-heading">
+            <div class="panel-title">
+              <h2 id="favorites-heading">Favorites</h2>
+              <span class="hint">Saved in this browser</span>
+            </div>
+            <div class="inline-row" style="margin-bottom:12px;">
+              <label class="visually-hidden" for="favNameInput">Favorite name</label>
+              <input type="text" id="favNameInput" maxlength="60" placeholder="Name this gradient…" title="Give your favorite a name">
+              <button type="button" class="btn btn-primary" id="saveFavBtn" title="Save the current gradient as a favorite">Save</button>
+            </div>
+            <div id="favoritesList"></div>
+            <p class="empty-state" id="favoritesEmpty">No favorites yet. Design something you love and save it here — it will survive a refresh.</p>
+          </section>
+
+          <button type="button" class="btn btn-danger btn-block" id="resetAllBtn" title="Restore the default gradient and settings">Reset All</button>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SEO content ===== -->
+    <div class="seo-content">
+      <section aria-labelledby="about-heading">
+        <h2 id="about-heading">What is a grainy gradient?</h2>
+        <p>A <strong>grainy gradient background</strong> is a smooth blend of two or more colours with a fine layer of film-like noise on top. The grain does two useful things: it hides the ugly banding that flat gradients often show on screens, and it gives the background a tactile, printed, almost photographic feel. Designers use grainy gradients for hero sections, social posts, app screens, presentation covers and wallpapers because they look premium without needing a photo.</p>
+        <p>This <strong>grainy gradient generator</strong> is a free <strong>gradient noise generator</strong> that runs entirely in your browser. Nothing is uploaded, nothing is watermarked, and every export is rendered at the exact size you ask for.</p>
+      </section>
+
+      <section aria-labelledby="howto-heading">
+        <h2 id="howto-heading">How to generate a grainy gradient background</h2>
+        <ol>
+          <li><strong>Pick a gradient type.</strong> Start with Linear for a classic blend, Radial for a glow, Mesh for an organic colour field, or Multi-color for a vivid sweep.</li>
+          <li><strong>Choose your colours.</strong> Use the colour pickers or type HEX values directly. Add up to 8 stops and drag each position slider to control where colours meet.</li>
+          <li><strong>Tune the grain.</strong> Set intensity for contrast, scale for grain size, opacity for visibility and density for coverage. Keep the seed if you love a texture — it reproduces it exactly.</li>
+          <li><strong>Try a preset.</strong> Browse 112 curated presets in 14 categories, or hit Randomize All for a surprise.</li>
+          <li><strong>Export.</strong> Download a PNG or JPG at a custom size, or grab a ready-made 4K gradient wallpaper in landscape, portrait or square.</li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="grain-use-heading">
+        <h2 id="grain-use-heading">How to use grain effects</h2>
+        <p>Grain is a seasoning, not the main dish. For website backgrounds, keep intensity around 20–40 and opacity around 40–60 so text stays readable. For posters and wallpapers, push intensity to 50–70 for a visible film look. A small scale (1–3 px) reads as fine film grain; a large scale (10–40 px) reads as a chunky, retro texture. Density below 100% leaves some areas clean, which works well when you want grain to feel organic rather than uniform.</p>
+        <p>Because the noise is generated from a seed, you can share the exact seed with a teammate and both of you will get the identical texture — useful for keeping a brand's backgrounds consistent.</p>
+      </section>
+
+      <section aria-labelledby="types-heading">
+        <h2 id="types-heading">Linear vs radial vs mesh gradients</h2>
+        <p><strong>Linear gradients</strong> blend colours along a straight line. They are the workhorse of web design — clean, predictable and great behind text.</p>
+        <p><strong>Radial gradients</strong> blend outward from a centre point, like a glow or a spotlight. Move the centre and change the radius to create vignettes, orbs and soft light effects.</p>
+        <p><strong>Mesh gradients</strong> blend several colour points placed anywhere on the canvas. Each point pulls the colours around it, producing soft, organic, multi-directional fields — the look behind many modern app and brand visuals. This tool renders mesh gradients pixel by pixel with gaussian falloff, so the blending is genuinely smooth.</p>
+        <p><strong>Multi-color gradients</strong> sweep colours around the centre in a full circle, giving vivid, prismatic results that work well for playful posters and social graphics.</p>
+      </section>
+
+      <section aria-labelledby="export-guide-heading">
+        <h2 id="export-guide-heading">How to export your gradient</h2>
+        <p>Choose PNG for the sharpest result (best for wallpapers and print) or JPG with a quality setting when you need a smaller file for the web. The 4K buttons export 3840×2160, 2160×3840 or 4096×4096 in one click. Custom sizes accept any whole-number width and height from 16 to 8192 pixels, with handy 16:9, 9:16, 1:1, 4:5 and 3:2 aspect-ratio buttons. Every export is rendered fresh at the final resolution — the preview is never upscaled — and the grain is baked into the exported image.</p>
+        <p>Prefer code over an image? The CSS generator gives you a copy-pasteable <code>background</code> declaration, with an optional SVG noise overlay that approximates the grain in pure CSS.</p>
+      </section>
+
+      <section aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="faq-item">
+          <h3>What is a grainy gradient background?</h3>
+          <p>A grainy gradient background is a smooth colour gradient with a fine film-like noise texture layered on top. The grain removes banding, adds a tactile, printed feel, and makes flat gradients look richer and more premium.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How do I generate a grainy gradient background?</h3>
+          <p>Pick a gradient type (linear, radial, mesh or multi-color), choose your colours, then tune the grain controls — intensity, scale, opacity, density and seed. The preview updates live, and you can download the result as PNG or JPG.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What is the difference between linear, radial and mesh gradients?</h3>
+          <p>A linear gradient blends colours along a straight line at an angle. A radial gradient blends outward from a centre point. A mesh gradient blends several colour points placed anywhere on the canvas, producing soft, organic, multi-directional colour fields.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can I download my gradient in 4K?</h3>
+          <p>Yes. The export panel offers 3840×2160 landscape, 2160×3840 portrait and 4096×4096 square 4K presets, plus custom sizes from 16 to 8192 pixels. Exports are rendered directly at the final resolution, never upscaled from the preview.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can I use the generated gradients for free?</h3>
+          <p>Yes. The generator is free to use and the backgrounds you create can be used in personal and commercial projects, including websites, social media, presentations and wallpapers.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can I copy the CSS for my gradient?</h3>
+          <p>Yes. The CSS generator produces a ready-to-paste background declaration for your gradient, including an optional SVG noise overlay that approximates the grain effect in pure CSS.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Does the grain seed matter?</h3>
+          <p>Yes. The noise is generated from a seeded random number generator, so the same seed always reproduces the exact same grain texture. Change the seed to get a fresh texture with the same settings.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Grainy Gradients — Free Grainy Gradient Background Generator Pro. All gradients are generated locally in your browser.</p>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="./">Home</a></li>
+          <li><a href="#page-title">Generator</a></li>
+          <li><a href="#presets-heading">Presets</a></li>
+          <li><a href="#faq-heading">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="presets.js"></script>
+  <script src="generator.js"></script>
+  <script src="storage.js"></script>
+  <script src="export.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

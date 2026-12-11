@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://huain12.github.io/grainy-gradient/sitemap.xml

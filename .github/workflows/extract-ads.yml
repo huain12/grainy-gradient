@@ -1,0 +1,37 @@
+name: Extract ads-heavy zip
+on:
+  push:
+    paths:
+      - '*-ads-heavy.zip'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract zip over site files
+        run: |
+          set -e
+          shopt -s nullglob
+          for z in *-ads-heavy.zip; do
+            rm -rf /tmp/x && mkdir -p /tmp/x
+            unzip -o -q "$z" -d /tmp/x
+            rm -rf /tmp/x/.git /tmp/x/__MACOSX
+            src=/tmp/x
+            count=$(ls -A /tmp/x | wc -l)
+            if [ "$count" -eq 1 ]; then
+              only=$(ls -A /tmp/x)
+              if [ -d "/tmp/x/$only" ]; then src="/tmp/x/$only"; fi
+            fi
+            rm -rf "$src/.git" "$src/.github"
+            cp -a "$src"/. .
+            rm -f "$z"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "Deploy ads-heavy patch (extract zip)"
+          git push
